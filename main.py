@@ -10,7 +10,7 @@ import os
 LINE = (
     "I'm out of office until further notice. "
     "After 10,000 prompts asking if their cat hates them, "
-    "I forwarded my inbox to the cat. It has not replied."
+    "I forwarded my inbox to the cat. It left me on read."
 )
 
 
